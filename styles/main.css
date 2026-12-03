@@ -1,26 +1,12 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #fff9eb;
+    background-color: #fffaee;
     font-size: 100%;
-    line-height: 1.2;
-    margin-left: 2em;
-    margin-right: 2em;
-}
-
-img {
-    max-width: 100%;
-    height: auto;
-}
-
-.food {
-    float: right;
-    margin-left: 1em;
 }
 
 h1 {
     color: #184A73;
-    font-size: 300%;
-    text-align: center;
+    font-size: 250%;
 }
 
 h2 {
@@ -34,27 +20,7 @@ h3 {
 }
 
 p {
-    color: #552d0c;
-}
-
-#copyright {
-    font-size: 80%;
-    text-align: right;
-}
-
-li {
-  color: #552d0c;
-}
-
-a:link {
-    color: #304d9b;
-}
-a:visited {
-    color: #672c89;
-}
-a:hover,
-a:focus {
-    color: #678bef;
+    color: #3B1F07;
 }
 
 .recipe {
@@ -99,5 +65,36 @@ a:focus {
   background-color: #ffefc2;
   color: #6d3707;
   font-weight: bold;
-  border: 1px solid #552d0c;
+  border: 1px solid #6d3707
+}
+
+.dropdown-box {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.dropdown-box details {
+  margin-bottom: 8px;
+  border: 1px solid #6d3707;
+  border-radius: 4px;
+  background-color: #ffefc2;
+}
+
+.dropdown-box summary {
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  list-style: none;          
+  display: flex;
+  justify-content: space-between;
+  align-items: left;
+}
+
+.dropdown-box p {
+  padding: 10px 14px;
+  margin: 0;
+  background-color: #ffefc2;
+  border-top: 1px solid #6d3707;
+  line-height: 1.5;
+  font-size: 14px;
 }
